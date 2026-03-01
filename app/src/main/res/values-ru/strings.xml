@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lab2ArtSpace</string>
+
+    <!-- кнопки и доступность -->
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+    <string name="btn_previous_cd">Показать предыдущее произведение</string>
+    <string name="btn_next_cd">Показать следующее произведение</string>
+
+    <!-- artwork 1 -->
+    <string name="artwork_1_title">Крик</string>
+    <string name="artwork_1_author_year">Эдвард Мунк (1863-1944)</string>
+    <string name="artwork_1_image_cd">Картина «Крик»</string>
+
+    <!-- artwork 2 -->
+    <string name="artwork_2_title">Три музыканта</string>
+    <string name="artwork_2_author_year">Пабло Пикассо</string>
+    <string name="artwork_2_image_cd">Три музыканта</string>
+
+    <!-- artwork 3 -->
+    <string name="artwork_3_title">Ночной дозор</string>
+    <string name="artwork_3_author_year">Рембрандт ван Рейн</string>
+    <string name="artwork_3_image_cd">Ночной дозор</string>
+</resources>
