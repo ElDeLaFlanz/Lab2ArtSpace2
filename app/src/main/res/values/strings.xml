@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">Lab2ArtSpace</string>
+
+    <!-- кнопки и доступность -->
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="btn_previous_cd">Show previous artwork</string>
+    <string name="btn_next_cd">Show next artwork</string>
+
+    <!-- artwork 1 -->
+    <string name="artwork_1_title">The Scream</string>
+    <string name="artwork_1_author_year">Edvard Munch (1863-1944)</string>
+    <string name="artwork_1_image_cd"> The Scream </string>
+
+    <!-- artwork 2 -->
+    <string name="artwork_2_title">Three Musicians</string>
+    <string name="artwork_2_author_year">Pablo Picasso</string>
+    <string name="artwork_2_image_cd">Three Musicians</string>
+
+    <!-- artwork 3 -->
+    <string name="artwork_3_title">Night Watch</string>
+    <string name="artwork_3_author_year">Rembrandt van Rijn</string>
+    <string name="artwork_3_image_cd">Night Watch</string>
 </resources>
